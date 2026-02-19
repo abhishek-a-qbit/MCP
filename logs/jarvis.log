@@ -1,0 +1,116 @@
+2026-02-19 11:29:21,756 - __main__ - INFO - Loading Whisper model: base
+2026-02-19 11:29:48,110 - __main__ - INFO - Initializing TTS engine
+2026-02-19 11:29:48,174 - comtypes.client._code_cache - INFO - Could not import comtypes.gen, trying to create it.
+2026-02-19 11:29:48,175 - comtypes.client._code_cache - INFO - Created comtypes.gen directory: 'C:\Users\Abhishek A\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-02-19 11:29:48,175 - comtypes.client._code_cache - INFO - Writing __init__.py file: 'C:\Users\Abhishek A\AppData\Roaming\Python\Python314\site-packages\comtypes\gen\__init__.py'
+2026-02-19 11:29:48,177 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\Abhishek A\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-02-19 11:29:48,196 - comtypes.client._generate - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-02-19 11:29:48,200 - comtypes.client._generate - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-02-19 11:29:48,269 - comtypes.client._generate - INFO - # Generating comtypes.gen.SpeechLib
+2026-02-19 11:29:48,276 - comtypes.client._generate - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-02-19 11:29:48,277 - comtypes.client._generate - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-02-19 11:29:48,283 - comtypes.client._generate - INFO - # Generating comtypes.gen.stdole
+2026-02-19 11:29:48,573 - __main__ - WARNING - Wake word detection not available - using push-to-talk
+2026-02-19 11:29:48,574 - __main__ - INFO - Starting Jarvis Voice Interface
+2026-02-19 11:30:00,487 - __main__ - INFO - Recording for 2 seconds...
+2026-02-19 11:30:02,718 - __main__ - INFO - Recording complete
+2026-02-19 11:30:02,718 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:30:03,629 - __main__ - ERROR - Transcription error: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 61440128000 bytes.
+2026-02-19 11:30:03,629 - __main__ - INFO - Speaking: 'I didn't catch that. Could you please repeat?'
+2026-02-19 11:30:17,050 - __main__ - INFO - Recording for 2 seconds...
+2026-02-19 11:30:19,185 - __main__ - INFO - Recording complete
+2026-02-19 11:30:19,186 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:30:20,057 - __main__ - ERROR - Transcription error: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 61440128000 bytes.
+2026-02-19 11:30:20,057 - __main__ - INFO - Speaking: 'I didn't catch that. Could you please repeat?'
+2026-02-19 11:31:23,731 - __main__ - INFO - Interrupted by user
+2026-02-19 11:31:23,732 - __main__ - INFO - Stopping Jarvis Voice Interface
+2026-02-19 11:32:30,812 - __main__ - INFO - Loading Whisper model: base
+2026-02-19 11:32:31,411 - __main__ - INFO - Initializing TTS engine
+2026-02-19 11:32:31,447 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Abhishek A\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-19 11:32:31,447 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\Abhishek A\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-02-19 11:32:31,555 - __main__ - WARNING - Wake word detection not available - using push-to-talk
+2026-02-19 11:32:31,556 - __main__ - INFO - Starting Jarvis Voice Interface
+2026-02-19 11:32:31,608 - __main__ - INFO - Continuous listening started...
+2026-02-19 11:32:36,338 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:36,355 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[555280], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:32:38,335 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:38,336 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[512432], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:32:40,335 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:40,336 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[512432], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:32:46,763 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:46,768 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[583152], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:32:48,914 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:48,916 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[514928], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:32:52,476 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:32:52,478 - __main__ - ERROR - Transcription error: stft(torch.ShortTensor[537392], n_fft=400, hop_length=160, win_length=400, window=torch.FloatTensor{[400]}, normalized=0, onesided=None, return_complex=1, align_to_window=None) : expected a tensor of floating point or complex values
+2026-02-19 11:33:09,821 - __main__ - INFO - Interrupted by user
+2026-02-19 11:33:09,821 - __main__ - INFO - Stopping Jarvis Voice Interface
+2026-02-19 11:33:09,821 - __main__ - INFO - Stopping Jarvis Voice Interface
+2026-02-19 11:33:46,638 - __main__ - INFO - Loading Whisper model: base
+2026-02-19 11:33:47,198 - __main__ - INFO - Initializing TTS engine
+2026-02-19 11:33:47,238 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Abhishek A\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-19 11:33:47,238 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\Abhishek A\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-02-19 11:33:47,347 - __main__ - WARNING - Wake word detection not available - using push-to-talk
+2026-02-19 11:33:47,347 - __main__ - INFO - Starting Jarvis Voice Interface
+2026-02-19 11:33:47,406 - __main__ - INFO - Continuous listening started...
+2026-02-19 11:33:50,254 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:33:52,265 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:33:53,253 - __main__ - INFO - Transcription: 'feeling yeah'
+2026-02-19 11:33:53,254 - __main__ - INFO - Speaking: 'I heard you say: 'feeling yeah'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:33:53,336 - __main__ - INFO - Transcription: 'can you hear me'
+2026-02-19 11:33:53,337 - __main__ - INFO - Speaking: 'I heard you say: 'can you hear me'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:33:53,337 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:04,939 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:06,930 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:07,459 - __main__ - INFO - Transcription: 'All right.'
+2026-02-19 11:34:07,461 - __main__ - INFO - Speaking: 'I heard you say: 'All right.'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:34:07,461 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:09,710 - __main__ - INFO - Transcription: 'If you minimize'
+2026-02-19 11:34:09,711 - __main__ - INFO - Speaking: 'I heard you say: 'If you minimize'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:34:09,711 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:15,378 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:15,939 - __main__ - INFO - Transcription: ''
+2026-02-19 11:34:17,374 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:17,982 - __main__ - INFO - Transcription: 'Can you minimize this window?'
+2026-02-19 11:34:17,983 - __main__ - INFO - Speaking: 'Hello! I'm Jarvis, your AI assistant. How can I help you today?'
+2026-02-19 11:34:17,983 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:27,005 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:27,652 - __main__ - INFO - Transcription: ''
+2026-02-19 11:34:28,993 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:31,320 - __main__ - INFO - Transcription: 'and jary screw's oh'
+2026-02-19 11:34:31,320 - __main__ - INFO - Speaking: 'I heard you say: 'and jary screw's oh'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:34:31,321 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:37,920 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:40,117 - __main__ - INFO - Transcription: 'Helen?'
+2026-02-19 11:34:40,117 - __main__ - INFO - Speaking: 'I heard you say: 'Helen?'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:34:40,117 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:52,081 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:54,051 - __main__ - INFO - Transcription: 'I said help'
+2026-02-19 11:34:54,051 - __main__ - INFO - Speaking: 'I can help you with various tasks:
+            - Check the time and date
+            - Search the web
+            - Manage your files
+            - Send emails
+            - Control smart home devices
+            - And much more! Just ask me what you need.'
+2026-02-19 11:34:54,051 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:34:54,062 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:34:54,661 - __main__ - INFO - Transcription: 'Hello not Helen.'
+2026-02-19 11:34:54,661 - __main__ - INFO - Speaking: 'Hello! I'm Jarvis, your AI assistant. How can I help you today?'
+2026-02-19 11:34:54,661 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:35:10,765 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:35:12,753 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:35:13,364 - __main__ - INFO - Transcription: 'Is it not about how things get doragood?'
+2026-02-19 11:35:13,364 - __main__ - INFO - Speaking: 'Hello! I'm Jarvis, your AI assistant. How can I help you today?'
+2026-02-19 11:35:13,364 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:35:13,708 - __main__ - INFO - Transcription: 'Can you minimize this window or not?'
+2026-02-19 11:35:13,708 - __main__ - INFO - Speaking: 'Hello! I'm Jarvis, your AI assistant. How can I help you today?'
+2026-02-19 11:35:13,711 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:35:18,400 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:35:19,375 - __main__ - INFO - Transcription: 'Okay. Peace.'
+2026-02-19 11:35:19,376 - __main__ - INFO - Speaking: 'I heard you say: 'Okay. Peace.'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:35:19,376 - __main__ - ERROR - TTS error: run loop already started
+2026-02-19 11:35:20,402 - __main__ - INFO - Transcribing audio...
+2026-02-19 11:35:21,041 - __main__ - INFO - Transcription: 'speak I want to hear it.'
+2026-02-19 11:35:21,041 - __main__ - INFO - Speaking: 'I heard you say: 'speak I want to hear it.'. I'm still learning how to respond to that. You can integrate me with Claude via MCP for more advanced responses.'
+2026-02-19 11:35:21,041 - __main__ - ERROR - TTS error: run loop already started

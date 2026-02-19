@@ -1,0 +1,8 @@
+{
+  "wake_word": "Jarvis",
+  "whisper_model": "base",
+  "tts_voice": "default",
+  "audio_device": null,
+  "sensitivity": 0.5,
+  "log_level": "INFO"
+}

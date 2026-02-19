@@ -1,0 +1,36 @@
+# Core MCP dependencies
+mcp>=1.0.0
+
+# Voice processing
+openai-whisper>=20231117
+torch>=2.0.0
+torchaudio>=2.0.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+pvporcupine>=3.0.1
+pyttsx3>=2.90
+
+# System control and automation
+psutil>=5.9.0
+schedule>=1.2.0
+winshell>=0.6
+
+# Email and communication
+smtplib-ssl>=1.0.0
+
+# Web and networking
+requests>=2.31.0
+webbrowser>=1.0
+
+# Data handling
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Configuration and logging
+python-dotenv>=1.0.0
+pathlib>=1.0.0
+
+# Optional: Advanced features
+# piper-tts>=1.0.0  # For better TTS (requires separate installation)
+# elevenlabs>=0.2.0  # For premium TTS (requires API key)
+# openai>=1.0.0     # For additional AI capabilities (requires API key)
